@@ -1,0 +1,47 @@
+Educational fixed exchange rates (not current market rates).
+
+************************************************
+         Currency Converter
+************************************************
+1. USD (US Dollar) to INR (Indian Rupee)
+2. EUR (Euro) to INR (Indian Rupee)
+3. INR (Indian Rupee) to USD (US Dollar)
+4. Exit Program
+************************************************
+Enter your choice (1-4): 
+--- USD to INR Conversion ---
+Enter amount in USD: 100.00 USD is equal to 8300.00 INR.
+
+************************************************
+         Currency Converter
+************************************************
+1. USD (US Dollar) to INR (Indian Rupee)
+2. EUR (Euro) to INR (Indian Rupee)
+3. INR (Indian Rupee) to USD (US Dollar)
+4. Exit Program
+************************************************
+Enter your choice (1-4): 
+--- EUR to INR Conversion ---
+Enter amount in EUR: 50.00 EUR is equal to 4500.00 INR.
+
+************************************************
+         Currency Converter
+************************************************
+1. USD (US Dollar) to INR (Indian Rupee)
+2. EUR (Euro) to INR (Indian Rupee)
+3. INR (Indian Rupee) to USD (US Dollar)
+4. Exit Program
+************************************************
+Enter your choice (1-4): 
+--- INR to USD Conversion ---
+Enter amount in INR: 830.00 INR is equal to 10.00 USD.
+
+************************************************
+         Currency Converter
+************************************************
+1. USD (US Dollar) to INR (Indian Rupee)
+2. EUR (Euro) to INR (Indian Rupee)
+3. INR (Indian Rupee) to USD (US Dollar)
+4. Exit Program
+************************************************
+Enter your choice (1-4): Thank you for using the Currency Converter. Goodbye!

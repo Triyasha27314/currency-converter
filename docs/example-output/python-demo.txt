@@ -1,0 +1,4 @@
+100 USD = 8300.00 INR | Fixed demo rates
+50 EUR = 4500.00 INR | Fixed demo rates
+830 INR = 10.00 USD | Fixed demo rates
+10 GBP = 1050.00 INR | Fixed demo rates
