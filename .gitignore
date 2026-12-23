@@ -1,0 +1,22 @@
+# C compiled files
+*.exe
+*.o
+/currency_converter
+/c/currency_converter
+/build/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Environment and IDE
+.env
+.vscode/
+.idea/
+
+# Personal conversion history
+conversion_history*.csv
